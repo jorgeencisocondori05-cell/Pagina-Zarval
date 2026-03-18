@@ -34,9 +34,7 @@ const Header = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white shadow-lg' : 'bg-transparent'
-      }`}
+      className="fixed top-0 left-0 right-0 z-50 bg-white shadow-lg transition-all duration-300"
     >
       <nav className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
@@ -46,12 +44,12 @@ const Header = () => {
             onClick={() => scrollToSection('hero')}
           >
             <img
-              src="/logo.jpg"
+              src="/logo1.png"
               alt="ZARVAL S.A.C Logo"
-              className="w-10 h-10 rounded-lg"
+              className="w-12 h-10 rounded-lg"
             />
-            <span className={`text-2xl font-bold ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
-              ZARVAL <span className="text-orange-500">S.A.C</span>
+            <span className="text-2xl font-bold text-gray-900">
+              ZARVAL <span className="text-orange-500">S.A.C.</span>
             </span>
           </motion.div>
 
@@ -60,9 +58,7 @@ const Header = () => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className={`font-medium transition-colors hover:text-orange-500 ${
-                  isScrolled ? 'text-gray-700' : 'text-white'
-                }`}
+                className="font-medium transition-colors hover:text-orange-500 text-gray-700"
               >
                 {item.label}
               </button>
@@ -80,9 +76,9 @@ const Header = () => {
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? (
-              <X className={isScrolled ? 'text-gray-900' : 'text-white'} />
+              <X className="text-gray-900" />
             ) : (
-              <Menu className={isScrolled ? 'text-gray-900' : 'text-white'} />
+              <Menu className="text-gray-900" />
             )}
           </button>
         </div>

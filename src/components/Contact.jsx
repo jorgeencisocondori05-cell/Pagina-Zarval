@@ -16,7 +16,7 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     const message = `Hola, soy ${formData.name}. Email: ${formData.email}. Tel: ${formData.phone}. Mensaje: ${formData.message}`;
-    const whatsappUrl = `https://wa.me/51944968036?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/51940369433?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
     toast({
       title: "¡Mensaje enviado!",
@@ -35,20 +35,14 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Teléfono',
-      detail: '944968036',
+      detail: '940369433',
       color: 'from-orange-500 to-orange-600'
     },
     {
       icon: Mail,
       title: 'Correo',
-      detail: 'ventas@ZARVAL.pe',
+      detail: 'ventas@zarval.pe',
       color: 'from-orange-400 to-orange-500'
-    },
-    {
-      icon: MapPin,
-      title: 'Dirección',
-      detail: 'Cerca de Portada del Sol 290 -296, Lima 15009',
-      color: 'from-orange-600 to-orange-700'
     }
   ];
 
@@ -122,7 +116,7 @@ const Contact = () => {
                     value={formData.phone}
                     onChange={handleChange}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent transition-all"
-                    placeholder="+51 914414745"
+                    placeholder="+51 940369433"
                   />
                 </div>
 

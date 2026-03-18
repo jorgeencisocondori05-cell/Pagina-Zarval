@@ -39,12 +39,12 @@ const Footer = () => {
           >
             <div className="flex items-center gap-2 mb-6">
               <img
-                src="/logo.jpg"
+                src="/logo1.png"
                 alt="ZARVAL S.A.C Logo"
-                className="w-10 h-10 rounded-lg"
+                className="w-12 h-10 rounded-lg"
               />
               <span className="text-2xl font-bold">
-                ZARVAL <span className="text-orange-500">S.A.C</span>
+                ZARVAL <span className="text-orange-500">S.A.C.</span>
               </span>
             </div>
             <p className="text-gray-400 mb-6 leading-relaxed">
@@ -115,15 +115,11 @@ const Footer = () => {
             <div className="space-y-4">
               <div className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-orange-500 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-400">944968036</span>
+                <span className="text-gray-400">940369433</span>
               </div>
               <div className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-orange-500 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-400">ventas@ZARVAL.pe</span>
-              </div>
-              <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-orange-500 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-400">Cerca de Portada del Sol 290 -296, Lima 15009</span>
+                <span className="text-gray-400">ventas@zarval.pe</span>
               </div>
             </div>
           </motion.div>
